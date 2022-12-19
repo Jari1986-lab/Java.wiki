@@ -1,0 +1,1 @@
+Tässä testattiin ainoastaan sprin bootin toimintaa Javassa.
